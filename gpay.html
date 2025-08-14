@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPay Payment Page</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: white;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        max-width: 800px;
+        margin: auto;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .gpay-logo {
+        font-size: 2.5rem;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .gpay-logo span {
+        color: #000;
+    }
+
+    .total-due {
+        margin-top: 30px;
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+
+     .pay-btn {
+    display: inline-block;
+    background-color: black; /* GPay blue */
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 30px;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+
+  .pay-btn:hover {
+    background-color: rgb(128, 122, 122);
+    transform: translateY(-2px);
+  }
+
+
+
+  /* Mobile responsive */
+  @media (max-width: 768px) {
+    .pay-btn {
+      font-size: 16px;
+      padding: 10px 20px;
+    }
+  }
+
+  /* Extra small devices */
+  @media (max-width: 480px) {
+    .pay-btn {
+      width: 100%;
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="gpay-logo">
+        <img src="tshirt/gpay.jpeg" alt="GPay" width="100">
+    </div>
+    <div class="total-due">Total Due : 1330</div>
+    <a href="paymentdone.html" class="pay-btn">Pay Now</a>
+</div>
+
+</body>
+</html>

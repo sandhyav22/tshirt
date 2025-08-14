@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Make Payment</title>
+<style>
+    body {
+        font-family: 'Hanuman', sans-serif;
+        margin: 0;
+        background-color: white;
+    }
+
+    .payment-container {
+        max-width: 900px;
+        background: white;
+        margin: 20px auto;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .payment-flex {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+
+    .payment-details {
+        flex: 1;
+        min-width: 250px;
+
+    }
+
+    .payment-details h3 {
+        margin-top: 0;
+        text-decoration: underline;
+    }
+
+    .product-image {
+        flex: 0 0 auto;
+        max-width: 250px;
+        text-align: center;
+    }
+
+    .product-image img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 6px;
+    }
+
+    .payment-details p {
+        margin: 6px 0;
+        
+    }
+
+    .payment-method {
+        margin-top: 20px;
+    }
+
+    .payment-method label {
+        display: flex;
+        align-items: center;
+        margin: 8px 0;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .payment-method input {
+        margin-left: auto;
+        transform: scale(1.2);
+        accent-color: brown;
+    }
+
+    /* Tablet */
+    @media (max-width: 1024px) {
+        .payment-flex {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .payment-details {
+            text-align: left;
+        }
+        .payment-method input {
+            margin-left: 10px;
+        }
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+        .payment-details, .product-image {
+            min-width: 100%;
+        }
+        .payment-method label {
+            justify-content: space-between;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="payment-container">
+    <h2>Make Payment</h2>
+    <div class="payment-flex">
+        
+        <!-- Product & Payment Details -->
+        <div class="payment-details">
+            <h3>Product Details</h3>
+            <p><b>Product Name</b>: Lady Anime T Shirt</p>
+            <p><b>Size</b>: Small</p>
+            <p><b>Colour</b>: Blue</p>
+            <p><b>Quantity</b>: 1</p>
+
+            <h3>Payment Detail</h3>
+            <p><b>Price</b>: 1299</p>
+            <p><b>Tax</b>: 30 (2%)</p>
+            <p><b>Total Amount</b>: 1330</p>
+
+            <div class="payment-method">
+                <h3>Pay via</h3>
+                <label>Phone Pe <input type="radio" name="payment"></label>
+                <label>Gpay <input type="radio" name="payment" id="gpay"></label>
+                <label>Upi <input type="radio" name="payment"></label>
+            </div>
+        </div>
+
+     
+        <div class="product-image">
+            <img src="tshirt/Anime/2.jpg" alt="Lady Anime T Shirt">
+        </div>
+
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

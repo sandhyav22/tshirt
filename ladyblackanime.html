@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackanime</title>
+    <link rel="stylesheet" href="style.css" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <style>
+    @media (max-width: 1024px) {
+    h3 {
+        margin-left: -100px;
+    }
+}
+
+/* Mobile (up to 600px) */
+@media (max-width: 600px) {
+    h3 {
+        margin-left: 0;
+        text-align: center; 
+    }
+}
+   </style>
+</head>
+<body>
+    <header class="navbar">
+    <div class="logo">
+       <h3 class="wave-text">
+      <span>D</span><span>A</span><span>Z</span><span>Z</span><span>I</span>
+    </h3>
+      </div>
+     
+ 
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="logo.html">Logo</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="shop.html">Shop</a></li>
+      </ul>
+    </nav>
+<div class="icons">
+  <div class="search-box">
+    <input type="text" placeholder="Search" />
+    <i class="fas fa-search"></i>
+  </div>
+</div>
+        <div class="icon-btn">
+  <a href="login.html">
+    <i class="fas fa-user login-icon" title="Login"></i>
+  </a>
+</div>  
+
+
+  <div class="icon-btn cart-icon" title="Cart"> 
+    <i class="fas fa-shopping-cart"></i>
+   </div>
+   
+</header>
+
+<main>
+    <div class="flex-container">
+       <div class="image-item1">
+      <img src="tshirt/Anime/2.jpg" alt="Image 1">
+      <button class="overlay-Btn">Limited Stocks</button>
+     </div>
+     <h3>Lady Anime Black T shirt</h3>
+     <h4>Product Description:-</h4>
+   
+     <p>The Lady Anime Printed T-shirt for Men is an essential piece of summer<br>
+    apparel. THis high-quality T-shirt combines the durability of 100% cotton with a trendy<br>
+    desgin to create a fashionable, comfortable look. The Half sleeves, Round Necks, and<br>
+    classic color combos give it an added level of style. Perfect for any occasion, this<br>
+    breathable shirt will keep you cool during those hot summer days.</p>
+    </div>
+    <table>
+        <tr>
+            <th>Size</th>
+            <th>Chest</th>
+            <th>Length</th>
+        </tr>
+        <tr>
+           <td>Small</td>
+           <td>40</td>
+           <td>28</td>
+        </tr>
+         <tr>
+           <td>Medium</td>
+           <td>42</td>
+           <td>29</td>
+        </tr>
+         <tr>
+           <td>Large</td>
+           <td>44</td>
+           <td>30</td>
+        </tr>
+         <tr>
+           <td>Extra Large</td>
+           <td>46</td>
+           <td>31.5</td>
+        </tr>
+    </table>
+    <br>
+<br>
+<h3 style="text-align: left;margin-left: 20px;">Customize Color T shirt</h3>
+
+<div class="tshirt-container">
+    <img src="tshirt/download.jpg" alt="Red T-shirt">
+    <img src="tshirt/blue.jpg" alt="Blue T-shirt">
+    <img src="tshirt/yellow.jpg" alt="Yellow T-shirt">
+    <img src="tshirt/black.jpg" alt="Black T-shirt">
+</div>
+
+    <div class="product-options">
+    <h3 style="text-align: left;  margin-left: -230px;">Lady Anime T Shirt</h3>
+
+    <div class="option">
+        <label>Select Color :</label>
+        <div class="colors">
+            <span class="color-circle" style="background:red;"></span>
+            <span class="color-circle" style="background:blue;"></span>
+            <span class="color-circle" style="background:yellow;"></span>
+            <span class="color-circle" style="background:black;"></span>
+        </div>
+    </div>
+
+    <div class="option">
+        <label>Select Size :</label>
+        <span>Small / Medium / Large / Extra Large</span>
+    </div>
+
+    <div class="option">
+        <label>Quantity :</label>
+        <div class="quantity-control">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+        </div>
+    </div>
+
+    <div class="option">
+        <label>Total Price :</label>
+        <span>1,299 + Tax</span>
+    </div>
+
+    <div class="option">
+        <label>Shirt Neck Design :</label>
+        <span>Round / v neck</span>
+    </div>
+
+    <div class="customize">
+        Want to customize more <button id="openUpload" class="link-button" style="color: blue;text-decoration: none;">Click Here</button>
+
+  <div id="uploadContainer" class="hidden">
+    <div class="upload-section">
+      <img src="tshirt/Anime/2.jpg" alt="T-Shirt Preview">
+
+      <div>
+        <label>Add Image :</label>
+          <button class="upload-btn" disabled>Upload in png / jpeg format</button>
+        <input type="file" id="imageUpload" accept="image/png, image/jpeg">
+      </div>
+
+      <div>
+        <label>Add Logo :</label>
+         <a href="logo.html" class="upload-btn">Logo</a>
+        <button class="upload-btn" disabled>Upload Logo</button>
+        <input type="file" id="logoUpload" accept="image/png, image/jpeg">
+      </div>
+
+      <button class="submit-btn" onclick="window.location.href='ladyblackanime.html'">Submit</button>
+    </div>
+  </div>
+ <script>
+    document.getElementById('openUpload').addEventListener('click', function() {
+      document.getElementById('uploadContainer').classList.toggle('hidden');
+    });
+  </script>
+    </div>
+</div>
+<br><br><br>
+   <a href="payment.html">
+  <button class="pay-btn">Pay Now</button>
+</a>
+</main>
+<br><br><br>
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQ s</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Service</h4>
+      <ul>
+        <li><a href="#">Mens T shirt</a></li>
+        <li><a href="#">Womens T shirt</a></li>
+        <li><a href="#">Sweat shirt</a></li>
+        <li><a href="#">Drop Cut</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Get in Touch with us</h4>
+      <p>Reach us :</p>
+      <a href="mailto:support@dazzistores.com">support@dazzistores.com</a>
+    </div>
+  </div>
+
+  <div class="footer-social">
+    <h4>Connect With Us</h4>
+    <div class="social-icons">
+      <a href="#"><img src="tshirt/fb.jpeg" alt="Facebook"></a>
+      <a href="#"><img src="tshirt/yt.png" alt="YouTube"></a>
+      <a href="#"><img src="tshirt/insta.jpeg" alt="Instagram"></a>
+    </div>
+  </div>
+
+  <p class="footer-bottom" style="font-size: 26px;">
+    Our site uses secure payment gateways. All major credit & debit cards accepted
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

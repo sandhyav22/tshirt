@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="stylesheet" href="style.css"/>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Hanuman',sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background: red;
+  position: relative;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.logo {
+  font-family:'Hanuman',sans-serif;
+  font-size: 28px;
+  font-weight: bolder;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 100px;
+  height: 100px;
+}
+
+/* Toggle for mobile */
+.toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Nav Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  font-size: 1.5rem;
+  color: black;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-family: 'Hanuman',sans-serif;
+}
+
+.nav-links li a:hover {
+  background-color: #e3f2fd;
+}
+
+/* Right-side icons */
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Reduced spacing */
+}
+
+/* Search */
+.search-box {
+  position: relative;
+  width: 250px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 8px 12px 8px 35px; /* extra left padding for the icon */
+  border: 1px solid transparent;
+  border-radius: 20px;
+  outline: none;
+  font-size: 16px;
+  background-color: rgb(207, 184, 184);
+  color: black;
+}
+
+.search-box i {
+  position: absolute;
+  left: 10px; /* distance from left edge */
+  top: 50%;
+  transform: translateY(-50%);
+  color: black;
+  pointer-events: none;
+}
+
+/* Login and Cart Icons */
+.icon-btn {
+  position: relative;
+  font-size: 22px;
+  cursor: pointer;
+  margin-left: 5px;
+  
+}
+.icon-btn a{
+  text-decoration: none;
+  color: #000;
+}
+.cart-icon {
+  position: relative;
+}
+
+/* ======= Responsive Media Query ======= */
+@media screen and (max-width: 1024px) {
+  .nav-links {
+    gap: 15px;
+  }
+  .search-box {
+    width: 200px;
+  }
+  .logo img {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+/* Mobile (up to 768px) */
+@media screen and (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    background: white;
+    padding: 15px 0;
+    gap: 10px;
+    border-top: 1px solid #ccc;
+  }
+  .toggle:checked ~ nav .nav-links {
+    display: flex;
+  }
+  .search-box {
+    width: 180px;
+  }
+  .icons {
+    gap: 12px;
+  }
+}
+
+/* Extra Small Mobile (up to 480px) */
+@media screen and (max-width: 480px) {
+  .logo img {
+    width: 60px;
+    height: 60px;
+  }
+  .logo span {
+    font-size: 20px;
+  }
+  .search-box {
+    width: 150px;
+  }
+  .nav-links li a {
+    font-size: 1.2rem;
+  }
+  .icon-btn {
+    font-size: 18px;
+  }
+}
+   </style>
+</head>
+<body>
+   <header class="navbar">
+    <div class="logo">
+   <h3 class="wave-text">
+      <span>D</span><span>A</span><span>Z</span><span>Z</span><span>I</span>
+    </h3>
+      </div>
+     
+ 
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="logo.html">Logo</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="shop.html">Shop</a></li>
+      </ul>
+    </nav>
+<div class="icons">
+  <div class="search-box">
+    <input type="text" placeholder="Search" />
+    <i class="fas fa-search"></i>
+  </div>
+</div>
+<div class="icon-btn">
+   <a href="login.html">
+    <i class="fas fa-user login-icon" title="Login"></i>
+  </a>
+</div>  
+<div class="icon-btn cart-icon" title="Cart"> 
+    <i class="fas fa-shopping-cart"></i>
+   </div>
+   
+</header>
+<br><br>
+
+<main>
+    <section class="Banner3">
+  
+    <div class="Banner-text3">
+      <h2>Customize Your Favorite<br> Character On Your Shirt</h2>
+    </div>
+ 
+</section>
+    <div class="container1">
+  <!-- Left Side - Filter -->
+  <div class="left">
+    <div class="filter-sidebar"> 
+      <div class="filter-header">
+        <span class="clear-all">Clear All</span>
+      </div>
+
+      <div class="filter-section">
+        <h4>Tags</h4>
+        <label><input type="checkbox"><span>Mens T shirt</span></label>
+        <label><input type="checkbox"><span>Womens T shirt</span></label>
+        <label><input type="checkbox"><span>Children Special</span></label>
+      </div>
+
+      <div class="filter-section">
+        <h4>Colour</h4>
+        <label><input type="checkbox"><span>Green</span></label>
+        <label><input type="checkbox"><span>Pink</span></label>
+        <label><input type="checkbox"><span>Red</span></label>
+        <label><input type="checkbox"><span>Blue</span></label>
+      </div>
+
+      <div class="filter-section">
+        <h4>Size</h4>
+        <label><input type="checkbox"><span>Medium</span></label>
+        <label><input type="checkbox"><span>Small</span></label>
+        <label><input type="checkbox"><span>Large</span></label>
+        <label><input type="checkbox"><span>Extra Large</span></label>
+      </div>
+
+      <div class="filter-section">
+        <h4>Category</h4>
+        <label><input type="checkbox"><span>Anime</span></label>
+        <label><input type="checkbox"><span>Cartoon</span></label>
+        <label><input type="checkbox"><span>Slogan</span></label>
+        <label><input type="checkbox"><span>Funny</span></label>
+      </div>
+
+      <button type="submit" class="filter-submit">Submit</button>
+    </div>
+  </div>
+
+  <!-- Right Side - Gallery -->
+  <div class="right">
+    <div class="image-grid1">
+      <div class="image-item1">
+        <img src="tshirt/Anime/11.jpg" alt="Image 1">
+        <button class="overlay-Btn1">Ou Stocks</button>
+        <h4 style="margin-top: 10px;">Cartoon T Shirt</h4>
+        <p style="color: gray;font-size: 15px;">Premium Shirt</p>
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.699</h5>
+      </div>
+      <div class="image-item1">
+        <img src="tshirt/Cartoon/18.jpg" alt="Image 2">
+        <button class="overlay-Btn">Limited Stocks</button>
+        <h4 style="margin-top: 10px;">Pikachu T Shirt</h4>
+        <p style="color: gray;font-size: 15px;">Premium Shirt</p>
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.999</h5>
+      </div>
+      <div class="image-item1">
+        <img src="tshirt/Cartoon/25.jpg" alt="Image 3">
+        <button class="overlay-Btn">Limited Stocks</button>
+        <h4 style="margin-top: 10px;">Tom T Shirt</h4>
+        <p style="color: gray;font-size: 15px;">Premium Shirt</p>
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.499</h5>
+      </div>
+      <div class="image-item1">
+        <img src="tshirt/Slogan/6.jpg" alt="Image 4">
+        <button class="overlay-Btn">Limited Stocks</button>
+        <h4 style="margin-top: 10px;">Slogan Pink T Shirt</h4>
+        <p style="color: gray;font-size: 15px;">Premium Shirt</p>
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.799</h5>
+      </div>
+      <div class="image-item1">
+        <img src="tshirt/Anime/23.jpg" alt="Image 5">
+        <button class="overlay-Btn">Limited Stocks</button>
+        <h4 style="margin-top: 10px;">Gray Anime T Shirt</h4>
+        <p style="color: gray;font-size: 15px;">Premium Shirt</p>
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.1,299</h5>
+      </div>
+      <div class="image-item1">
+        <img src="tshirt/Slogan/17.jpg" alt="Image 6">
+        <button class="overlay-Btn">Limited Stocks</button>
+        <h4 style="margin-top: 10px;">Slogan T Shirt</h4>
+        <p style="color: gray;font-size: 15px;">Premium Shirt</p>
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.599</h5>
+      </div>
+    </div>
+    <div class="button-container2">
+  <button type="submit" class="explore-btn">Explore More</button>
+</div>
+  </div>
+
+</div>
+<br><br><br><br>
+<div class="container1">
+   <div class="right">
+<h3>Want To Customize Logo ? </h3>
+<div class="image-grid2">
+      <div class="Image-item1">
+        <img src="tshirt/9.jpg" alt="Image 1">
+        <button class="overlay-Btn1">Ou Stocks</button>
+        <h4 style="margin-top: 10px;">Desineer Logo</h4>
+        
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.499</h5>
+      </div>
+      <div class="Image-item1">
+        <img src="tshirt/10.jpg" alt="Image 2">
+        <button class="overlay-Btn">Limited Stocks</button>
+        <h4 style="margin-top: 10px;">Clothing Logo</h4>
+        
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.799</h5>
+      </div>
+      <div class="Image-item1">
+        <img src="tshirt/11.jpg" alt="Image 3">
+        <button class="overlay-Btn">Limited Stocks</button>
+        <h4 style="margin-top: 10px;">Painting Logo</h4>
+        
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.399</h5>
+      </div>
+      <div class="Image-item1">
+        <img src="tshirt/12.png" alt="Image 4">
+        <button class="overlay-Btn">Limited Stocks</button>
+        <h4 style="margin-top: 10px;">New Logo</h4>
+        
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.399</h5>
+      </div>
+      <div class="Image-item1">
+        <img src="tshirt/14.jpg" alt="Image 5">
+        <button class="overlay-Btn">Limited Stocks</button>
+        <h4 style="margin-top: 10px;">Science Logo</h4>
+        
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.599</h5>
+      </div>
+      <div class="Image-item1">
+        <img src="tshirt/15.png" alt="Image 6">
+        <button class="overlay-Btn">Limited Stocks</button>
+        <h4 style="margin-top: 10px;">Clothing Logo</h4>
+        
+        <h5 style="color: rgba(255, 0, 0, 0.8);">Rs.599</h5>
+      </div>
+    </div>
+    <div class="button-container3">
+  <button type="submit" class="explore-btn">Explore More</button>
+</div>
+  </div>
+  </div>
+  </div>
+</main>
+
+
+<br><br><br><br><br>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQ s</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Service</h4>
+      <ul>
+        <li><a href="#">Mens T shirt</a></li>
+        <li><a href="#">Womens T shirt</a></li>
+        <li><a href="#">Sweat shirt</a></li>
+        <li><a href="#">Drop Cut</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Get in Touch with us</h4>
+      <p>Reach us :</p>
+      <a href="mailto:support@dazzistores.com">support@dazzistores.com</a>
+    </div>
+  </div>
+
+  <div class="footer-social">
+    <h4>Connect With Us</h4>
+    <div class="social-icons">
+      <a href="#"><img src="tshirt/fb.jpeg" alt="Facebook"></a>
+      <a href="#"><img src="tshirt/yt.png" alt="YouTube"></a>
+      <a href="#"><img src="tshirt/insta.jpeg" alt="Instagram"></a>
+    </div>
+  </div>
+
+  <p class="footer-bottom" style="font-size: 26px;">
+    Our site uses secure payment gateways. All major credit & debit cards accepted
+  </p>
+</footer>
+
+</body>
+</html>
